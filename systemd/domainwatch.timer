@@ -1,0 +1,12 @@
+[Unit]
+Description=Degerli domain takibi - gunde iki tam kontrol
+
+[Timer]
+# .com/.net silinmeleri her gun 12:00 UTC'de baslar; ilk kontrol hemen sonrasina denk gelir
+OnCalendar=*-*-* 13:30:00 UTC
+OnCalendar=*-*-* 01:30:00 UTC
+RandomizedDelaySec=10m
+Persistent=true
+
+[Install]
+WantedBy=timers.target

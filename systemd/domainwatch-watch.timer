@@ -1,0 +1,9 @@
+[Unit]
+Description=Domain takibi - silinmek uzere olanlar icin 10 dakikada bir
+
+[Timer]
+OnCalendar=*:0/10
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

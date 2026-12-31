@@ -1,0 +1,8 @@
+[Unit]
+Description=Domain takibi - silinmek uzere olanlarin sik kontrolu
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/domain_search
+ExecStart=/usr/bin/python3 /opt/domain_search/domainwatch.py watch
+TimeoutStartSec=8min

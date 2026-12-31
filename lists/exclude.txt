@@ -1,0 +1,1 @@
+# Hic takip edilmeyecek domainler (satir basina bir tane)

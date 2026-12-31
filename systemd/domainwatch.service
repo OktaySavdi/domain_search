@@ -1,0 +1,8 @@
+[Unit]
+Description=Degerli domain takibi (gunluk kontrol + ntfy)
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/domain_search
+ExecStart=/usr/bin/python3 /opt/domain_search/domainwatch.py run
+TimeoutStartSec=3h
